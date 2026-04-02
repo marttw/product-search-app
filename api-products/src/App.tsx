@@ -1,15 +1,7 @@
-import './App.css'
+import "./App.css";
 
 function App() {
-
-  return (
-    <div className='page'>
-
-      <form>
-        <input placeholder='adidas'></input>
-      </form>
-    </div>
-  )
+  return <h1>Page</h1>;
 }
 
-export default App
+export default App;
